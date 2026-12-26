@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "935728785945",
+    "project_id": "meet-medinipur",
+    "storage_bucket": "meet-medinipur.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:935728785945:android:9615eb90649a4dd8b21888",
+        "android_client_info": {
+          "package_name": "com.example.meet_medinipur"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwR2y67UFCcV_5Fba-GHLCk32lzAHHHDg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
